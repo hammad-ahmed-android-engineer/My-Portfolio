@@ -207,6 +207,38 @@ svg {
   animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+@keyframes techMarqueeLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes techMarqueeRight {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-tech-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: techMarqueeLeft 42s linear infinite;
+  will-change: transform;
+}
+
+.animate-tech-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: techMarqueeRight 46s linear infinite;
+  will-change: transform;
+}
+
 /* ----------------------------------------------------------------
    SCROLLBARS
    ---------------------------------------------------------------- */

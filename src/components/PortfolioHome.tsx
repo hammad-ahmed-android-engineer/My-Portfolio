@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
+import { TechStackCarousel } from "@/components/sections/TechStackCarousel";
 import { ImpactMetrics } from "@/components/sections/ImpactMetrics";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { ArchitectureSection } from "@/components/sections/ArchitectureSection";
@@ -106,6 +107,11 @@ export function PortfolioHome({ initialData }: PortfolioHomeProps) {
           personalInfo={data.personalInfo}
           onOpenCoverLetter={() => setIsCoverLetterOpen(true)}
           onOpenCv={() => setIsCvOpen(true)}
+        />
+        <TechStackCarousel
+          skills={data.skills}
+          projects={data.projects}
+          experiences={data.experiences}
         />
         <ImpactMetrics metrics={data.metrics} />
         <ServicesSection services={data.services} />

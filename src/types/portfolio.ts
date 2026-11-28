@@ -114,6 +114,38 @@ export interface Certification {
   skills: string[];
 }
 
+export type TechIconKey =
+  | "kotlin"
+  | "android"
+  | "jetpack-compose"
+  | "coroutines-flow"
+  | "clean-architecture"
+  | "dagger-hilt"
+  | "room-db"
+  | "material-3"
+  | "multi-module"
+  | "java"
+  | "retrofit-okhttp"
+  | "workmanager"
+  | "firebase"
+  | "checkout-tap"
+  | "profiler-perf"
+  | "junit-mockk"
+  | "camerax"
+  | "play-console"
+  | "git-ci-cd"
+  | "android-studio"
+  | "custom";
+
+export interface TechStackItem {
+  id: string;
+  name: string;
+  category: string;
+  accentColor: string;
+  badgeBg: string;
+  iconKey: TechIconKey;
+}
+
 export interface PersonalStats {
   experienceYears?: string;
   crashFreeRate?: string;
